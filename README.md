@@ -22,7 +22,7 @@ cmake --build build -j
 # Binary lands at build/luajit-decompiler-v2
 ```
 
-Feel free to [report any issues](https://github.com/fredericodeveloper/luajit-decompiler-v2-linux/issues/new) you have with this Linux port.
+Feel free to [report any issues](https://github.com/fredericois/luajit-decompiler-v2-linux/issues/new) you have with this Linux port.
 
 ## TODO
 
